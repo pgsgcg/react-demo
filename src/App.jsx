@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 //import Layout from "./layout/Layout";
-import Layout from "./layout/primary/PrimaryLayout";
+//import Layout from "./layout/primary/PrimaryLayout";
+import Layout from "./layout/secondary/SecondaryLayout";
 import Dashboard from "./pages/Dashboard";
 import Reports from "./pages/Reports";
 import Settings from "./pages/Settings";

@@ -18,7 +18,7 @@ const theme = createTheme({
 ReactDOM.createRoot(document.getElementById("root")).render(
   <ThemeProvider theme={theme}>
     <CssBaseline />
-    <BrowserRouter>
+    <BrowserRouter basename="/coal-distribution">
       <App />
     </BrowserRouter>
   </ThemeProvider>
